@@ -1,0 +1,19 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# NetBeans
+nbproject/private/
+
+# IDEs (IntelliJ, VS Code, etc.)
+/.idea/
+/*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Compilados
+*.class
+*.log
